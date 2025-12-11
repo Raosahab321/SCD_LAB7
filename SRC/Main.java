@@ -29,7 +29,8 @@ class LoggingThread extends Thread {
         }
     }
 }
-
+// main class 
+// i have added these comment
 public class Main {
     public static void main(String[] args) {
         CalculationThread t1 = new CalculationThread();
